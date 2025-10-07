@@ -1,0 +1,233 @@
+def lotr_quiz():
+    while True:
+        score = 0
+        total_possible = 0
+        answers = []
+
+        print("\nWelcome! This is a thrilling quiz to test whether you are truly a fan of The Lord of the Rings.")
+        print("You are Frodo Baggins, a brave hobbit tasked with destroying the One Ring in the fires of Mount Doom.")
+        print("Your journey will be long and full of choices — your answers will decide the fate of Middle-earth.")
+        print("===============================================================")
+
+        start = input("\nAre you ready to begin your journey? (yes/no): ").lower()
+        while start not in ["yes", "no"]:
+            start = input("Please type 'yes' or 'no': ").lower()
+        answers.append(start)
+        if start == "no":
+            print("\nThe darkness grows while you hesitate. The fate of Middle-earth is sealed.")
+            break
+
+        # === Q1 ===
+        q1 = input("\nGandalf appears in the Shire. Will you take the Ring to Rivendell? (yes/no): ").lower()
+        while q1 not in ["yes", "no"]:
+            q1 = input("Please type 'yes' or 'no': ").lower()
+        answers.append(q1)
+        total_possible += 1
+        if q1 == "yes":
+            score += 1
+            print("You accept your fate and leave the Shire under cover of night.")
+        else:
+            print("Without you, the Ring falls into darkness.")
+            break
+        print(f"Current Score: {score}/{total_possible}")
+
+        # === Q2 ===
+        q2 = input("\nSam catches you leaving. Do you let him join? (yes/no): ").lower()
+        while q2 not in ["yes", "no"]:
+            q2 = input("Please type 'yes' or 'no': ").lower()
+        answers.append(q2)
+        total_possible += 1
+        if q2 == "yes":
+            score += 1
+            print("Sam's loyalty will be your strength.")
+        else:
+            print("You walk alone, burdened by fear.")
+        print(f"Current Score: {score}/{total_possible}")
+
+        # === Q3 ===
+        q3 = input("\nMerry and Pippin demand to come too. Do you allow them? (yes/no): ").lower()
+        while q3 not in ["yes", "no"]:
+            q3 = input("Please type 'yes' or 'no': ").lower()
+        answers.append(q3)
+        total_possible += 1
+        if q3 == "yes":
+            score += 1
+            print("Their friendship and courage will help you later.")
+        else:
+            print("Without them, your path is darker.")
+        print(f"Current Score: {score}/{total_possible}")
+
+        # === Q4 ===
+        q4 = input("\nIn Bree, a ranger named Strider offers help. Do you trust him? (yes/no): ").lower()
+        while q4 not in ["yes", "no"]:
+            q4 = input("Please type 'yes' or 'no': ").lower()
+        answers.append(q4)
+        total_possible += 1
+        if q4 == "yes":
+            score += 1
+            print("Strider is Aragorn, heir of Isildur. A wise choice.")
+        else:
+            print("Without him, the Nazgûl find you sooner.")
+        print(f"Current Score: {score}/{total_possible}")
+
+        # === Q5 ===
+        q5 = input("\nYou are attacked by the Nazgûl at Weathertop. Do you fight back or run? (fight/run): ").lower()
+        while q5 not in ["fight", "run"]:
+            q5 = input("Please type 'fight' or 'run': ").lower()
+        answers.append(q5)
+        total_possible += 1
+        if q5 == "fight":
+            score += 1
+            print("You are wounded but show great courage.")
+        else:
+            print("Running keeps you safe, but fear grows.")
+        print(f"Current Score: {score}/{total_possible}")
+
+        # === Q6 ===
+        q6 = input("\nIn Rivendell, the Council meets. Do you volunteer to carry the Ring to Mordor? (yes/no): ").lower()
+        while q6 not in ["yes", "no"]:
+            q6 = input("Please type 'yes' or 'no': ").lower()
+        answers.append(q6)
+        total_possible += 1
+        if q6 == "yes":
+            score += 1
+            print("The Fellowship is formed around your courage.")
+        else:
+            print("The burden falls to another, but trust falters.")
+        print(f"Current Score: {score}/{total_possible}")
+
+        # === Q7 ===
+        q7 = input("\nOn Caradhras, snow blocks your path. Do you attempt the mountain again or go through Moria? (mountain/moria): ").lower()
+        while q7 not in ["mountain", "moria"]:
+            q7 = input("Please type 'mountain' or 'moria': ").lower()
+        answers.append(q7)
+        total_possible += 1
+        if q7 == "moria":
+            score += 1
+            print("The mines are dark and full of peril.")
+        else:
+            print("You nearly freeze before turning back.")
+        print(f"Current Score: {score}/{total_possible}")
+
+        # === Q8 ===
+        q8 = input("\nA Balrog appears in Moria. Do you help Gandalf or flee with the others? (help/flee): ").lower()
+        while q8 not in ["help", "flee"]:
+            q8 = input("Please type 'help' or 'flee': ").lower()
+        answers.append(q8)
+        total_possible += 1
+        if q8 == "help":
+            score += 1
+            print("You stand by Gandalf as he faces the Balrog.")
+        else:
+            print("Gandalf sacrifices himself to save you all.")
+        print(f"Current Score: {score}/{total_possible}")
+
+        # === Q9 ===
+        q9 = input("\nIn Lothlórien, Galadriel offers you a vision. Do you accept it? (accept/reject): ").lower()
+        while q9 not in ["accept", "reject"]:
+            q9 = input("Please type 'accept' or 'reject': ").lower()
+        answers.append(q9)
+        total_possible += 1
+        if q9 == "accept":
+            score += 1
+            print("The light of Eärendil will guide you in dark places.")
+        else:
+            print("You leave without guidance for the dark ahead.")
+        print(f"Current Score: {score}/{total_possible}")
+
+        # === Q10 ===
+        q10 = input("\nBoromir tries to take the Ring. Do you forgive him? (forgive/run): ").lower()
+        while q10 not in ["forgive", "run"]:
+            q10 = input("Please type 'forgive' or 'run': ").lower()
+        answers.append(q10)
+        total_possible += 1
+        if q10 == "forgive":
+            score += 1
+            print("Boromir dies protecting Merry and Pippin. His honor is redeemed.")
+        else:
+            print("You flee and his death is filled with regret.")
+        print(f"Current Score: {score}/{total_possible}")
+
+        # === Q11 ===
+        q11 = input("\nSam catches you leaving alone. Do you let him come? (let/send): ").lower()
+        while q11 not in ["let", "send"]:
+            q11 = input("Please type 'let' or 'send': ").lower()
+        answers.append(q11)
+        total_possible += 1
+        if q11 == "let":
+            score += 1
+            print("Sam is your truest friend and strongest ally.")
+        else:
+            print("You walk alone. Doubt weighs heavy on you.")
+        print(f"Current Score: {score}/{total_possible}")
+
+        # === Q12 ===
+        q12 = input("\nGollum offers to guide you. Do you trust him? (yes/no): ").lower()
+        while q12 not in ["yes", "no"]:
+            q12 = input("Please type 'yes' or 'no': ").lower()
+        answers.append(q12)
+        total_possible += 1
+        if q12 == "yes":
+            score += 1
+            print("A dangerous choice, but he knows the way.")
+        else:
+            print("Without him, you become lost in the dark lands.")
+        print(f"Current Score: {score}/{total_possible}")
+
+        # === Q13 ===
+        q13 = input("\nYou reach Mount Doom. Do you destroy the Ring or claim it? (destroy/claim): ").lower()
+        while q13 not in ["destroy", "claim"]:
+            q13 = input("Please type 'destroy' or 'claim': ").lower()
+        answers.append(q13)
+        total_possible += 2  # Weighted question
+        if q13 == "destroy":
+            score += 2
+            print("The Ring is cast into the fire. Sauron is defeated.")
+        else:
+            print("The Ring corrupts you. Gollum bites it off and falls into the fire.")
+            score -= 1
+        print(f"Current Score: {score}/{total_possible}")
+
+        # === Q14 ===
+        q14 = input("\nThe Eagles arrive overhead. Do you call for help or keep moving on your own? (call/move): ").lower()
+        while q14 not in ["call", "move"]:
+            q14 = input("Please type 'call' or 'move': ").lower()
+        answers.append(q14)
+        total_possible += 1
+        if q14 == "call":
+            score += 1
+            print("The Eagles lift you closer to safety.")
+        else:
+            print("Your journey grows harder, but you press on.")
+        print(f"Current Score: {score}/{total_possible}")
+
+        # === FINAL OUTCOME ===
+        print("\n===============================================================")
+        print(f"FINAL SCORE: {score}/{total_possible}")
+        print("Your choices were:")
+        for i, ans in enumerate(answers, start=1):
+            print(f"Q{i}: {ans}")
+        print("===============================================================")
+
+        if q13 == "claim":
+            print("You claimed the Ring's power for yourself. A new Dark Lord rises in Middle-earth.")
+        elif answers.count("no") >= 5:
+            print("Your doubt and hesitation doomed the quest. Shadows cover the land.")
+        elif score >= total_possible * 0.8:
+            print("You made brave and wise choices. Middle-earth is safe for now. Well done.")
+        elif score >= total_possible * 0.6:
+            print("Your journey was hard-fought. The light holds back the darkness, but scars remain.")
+        else:
+            print("The Ring's corruption was too strong. Middle-earth falls into shadow.")
+
+        restart = input("\nDo you want to try the quest again? (yes/no): ").lower()
+        while restart not in ["yes", "no"]:
+            restart = input("Please type 'yes' or 'no': ").lower()
+        if restart == "no":
+            print("\nMay the stars guide you. Thank you for playing my LOTR quiz.")
+            break
+        else:
+            print("\nYour adventure begins again...")
+
+# Run the quiz
+lotr_quiz()
